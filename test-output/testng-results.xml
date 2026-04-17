@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="24" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-15T02:09:27 GMT-07:00" name="Hackathon EmiCalculator Suite" finished-at="2026-04-15T02:13:29 GMT-07:00" duration-ms="241713">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-04-15T02:09:27 GMT-07:00" name="BDD Cucumber Tests" finished-at="2026-04-15T02:13:29 GMT-07:00" duration-ms="241713">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:09:27 GMT-07:00" name="setUpClass" finished-at="2026-04-15T02:09:31 GMT-07:00" duration-ms="4065" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@20e48e63]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:09:31 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:09:43 GMT-07:00" duration-ms="11272" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:09:43 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:09:52 GMT-07:00" duration-ms="9214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:09:52 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:01 GMT-07:00" duration-ms="9242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:01 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:10 GMT-07:00" duration-ms="9195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:10 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:20 GMT-07:00" duration-ms="9109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:20 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:29 GMT-07:00" duration-ms="9143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:29 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:38 GMT-07:00" duration-ms="9205" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:38 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:47 GMT-07:00" duration-ms="9249" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:47 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:10:56 GMT-07:00" duration-ms="9132" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:10:56 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:05 GMT-07:00" duration-ms="9071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:05 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:14 GMT-07:00" duration-ms="9027" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:14 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:23 GMT-07:00" duration-ms="9068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:23 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:32 GMT-07:00" duration-ms="9046" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:32 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:42 GMT-07:00" duration-ms="9078" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:42 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:11:51 GMT-07:00" duration-ms="9118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:11:51 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:00 GMT-07:00" duration-ms="9105" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:00 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:09 GMT-07:00" duration-ms="9118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:09 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:18 GMT-07:00" duration-ms="9098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:18 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:27 GMT-07:00" duration-ms="9065" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:27 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:36 GMT-07:00" duration-ms="9122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Car Loan Calculation and Write Back"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:36 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:46 GMT-07:00" duration-ms="10194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Home Loan Table Extraction"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:46 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:12:59 GMT-07:00" duration-ms="12509" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Loan Calculator UI and Input Validation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:12:59 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:13:14 GMT-07:00" duration-ms="15371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Loan Calculator UI and Input Validation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:13:14 GMT-07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-15T02:13:26 GMT-07:00" duration-ms="12135" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Loan Calculator UI and Input Validation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI Calculator End-to-End Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@22fcf7ab]" started-at="2026-04-15T02:13:26 GMT-07:00" name="tearDownClass" finished-at="2026-04-15T02:13:29 GMT-07:00" duration-ms="2668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- BDD Cucumber Tests -->
+  </suite> <!-- Hackathon EmiCalculator Suite -->
+</testng-results>
